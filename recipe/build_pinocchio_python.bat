@@ -7,6 +7,7 @@ cd build
 
 :: Configure
 :: Turn OpenMP OFF because of https://github.com/stack-of-tasks/pinocchio/issues/2440
+:: -DBoost_USE_DEBUG_RUNTIME should be removed when jrl-v2 migration is done
 cmake ^
     -G Ninja ^
     -DCMAKE_INSTALL_PREFIX=%LIBRARY_PREFIX% ^
@@ -25,6 +26,7 @@ cmake ^
     -DBUILD_WITH_SDF_SUPPORT=ON ^
     -DBUILD_PYTHON_BINDINGS_WITH_BOOST_MPFR_SUPPORT=OFF ^
     -DBUILD_TESTING=OFF ^
+    -DBoost_USE_DEBUG_RUNTIME=OFF ^
     %SRC_DIR%
 if errorlevel 1 exit 1
 
