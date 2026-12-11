@@ -10,10 +10,18 @@ channel_sources:
 - conda-forge
 channel_targets:
 - conda-forge main
+clang_compiler:
+- clang-cl
+clang_compiler_version:
+- '22'
+clangxx_compiler:
+- clang-cl
+clangxx_compiler_version:
+- '22'
 console_bridge:
 - '1.0'
 cxx_compiler:
-- clang-cl
+- vs
 cxx_compiler_version:
 - '2022'
 eigen_abi_devel:
