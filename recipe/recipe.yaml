@@ -27,7 +27,13 @@ outputs:
           else: build_pinocchio_cpp.sh
     requirements:
       build:
-        - ${{ compiler('cxx') }}
+        - if: not win
+          then:
+            - ${{ compiler('c') }}
+            - ${{ compiler('cxx') }}
+          else:
+            - ${{ compiler('clang') }}
+            - ${{ compiler('clangxx') }}
         - ${{ stdlib("c") }}
         - cmake
         - ninja
@@ -86,7 +92,13 @@ outputs:
             - python
             - cross-python_${{ target_platform }}
             - numpy
-        - ${{ compiler('cxx') }}
+        - if: not win
+          then:
+            - ${{ compiler('c') }}
+            - ${{ compiler('cxx') }}
+          else:
+            - ${{ compiler('clang') }}
+            - ${{ compiler('clangxx') }}
         - ${{ stdlib("c") }}
         - cmake
         - ninja
