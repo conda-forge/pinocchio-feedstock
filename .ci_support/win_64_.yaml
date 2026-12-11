@@ -1,5 +1,7 @@
 c_compiler:
-- vs2022
+- vs
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 casadi:
@@ -8,10 +10,20 @@ channel_sources:
 - conda-forge
 channel_targets:
 - conda-forge main
+clang_compiler:
+- clang-cl
+clang_compiler_version:
+- '22'
+clangxx_compiler:
+- clang-cl
+clangxx_compiler_version:
+- '22'
 console_bridge:
 - '1.0'
 cxx_compiler:
-- clang-cl
+- vs
+cxx_compiler_version:
+- '2022'
 eigen_abi_devel:
 - 5.0.1
 github_actions_labels:
@@ -20,12 +32,13 @@ libboost_devel:
 - '1.90'
 libboost_python_devel:
 - '1.90'
+octomap:
+- '2.0'
 pin_run_as_build:
   python:
     min_pin: x.x
     max_pin: x.x
 python:
-- 3.10.* *_cpython
 - 3.11.* *_cpython
 - 3.12.* *_cpython
 - 3.13.* *_cp313
