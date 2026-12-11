@@ -15,7 +15,7 @@ source:
   sha256: b2ac9575bd4f38e0584e0d61586a95de1aeaa17c6877e31e99f1d4b913d602d8
 
 build:
-  number: 1
+  number: 2
 
 outputs:
   - package:
@@ -39,6 +39,8 @@ outputs:
         - eigen
         - urdfdom
         - libcoal
+        # Dependency through headers
+        - octomap
         - libboost-devel
         - casadi
         - qhull
