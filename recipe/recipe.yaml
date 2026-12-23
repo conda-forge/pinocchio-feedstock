@@ -4,7 +4,7 @@ context:
   name: pinocchio
   cppname: libpinocchio
   pythonname: pinocchio-python
-  version: 4.1.0
+  version: "4.2.0"
 
 recipe:
   name: ${{ name|lower }}-split
@@ -12,10 +12,10 @@ recipe:
 
 source:
   url: https://github.com/stack-of-tasks/${{ name }}/releases/download/v${{ version }}/${{ name }}-${{ version }}.tar.gz
-  sha256: b2ac9575bd4f38e0584e0d61586a95de1aeaa17c6877e31e99f1d4b913d602d8
+  sha256: 2c365a54e800238c8696fd95a7f9a336dd409f1fb418e16817add7842e0b7afe
 
 build:
-  number: 2
+  number: 0
 
 outputs:
   - package:
